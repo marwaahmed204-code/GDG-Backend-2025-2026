@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Document</title>
+</head>
+<body>
+
+    <form method="get">
+
+        <label for="token">Token</label>
+        <input type="hidden" id="token" name="Token" value="b92f1fc2fce391ad7af633723afd3055">
+        <br><br>
+
+        <label for="email">Email</label>
+        <input type="email" id="email" name="Email" value="o@o.com" readonly>
+        <br><br>
+
+        <label for="username">Username</label>
+        <input type="text" id="username" name="Username" minlength="5" maxlength="20" required autofocus>
+
+        <h3>Skills</h3>
+        <input type="checkbox" id="ps" name="skills" value="Problem Solving" checked>
+        <label for="ps">Problem Solving</label><br>
+
+        <input type="checkbox" id="lt" name="skills" value="Logical Thinking">
+        <label for="lt">Logical Thinking</label><br>
+
+        <input type="checkbox" id="as" name="skills" value="Advanced Search">
+        <label for="as">Advanced Search</label><br>
+
+        <input type="checkbox" id="an" name="skills" value="Analysis">
+        <label for="an">Analysis</label><br>
+
+        <input type="checkbox" id="pl" name="skills" value="Planning">
+        <label for="pl">Planning</label><br>
+        <hr>
+
+        <h3>Job</h3>
+        <input type="radio" id="front" name="job" value="Front-End Developer">
+        <label for="front">Front-End Developer</label><br>
+
+        <input type="radio" id="back" name="job" value="Back-End Developer" checked>
+        <label for="back">Back-End Developer</label><br>
+
+        <input type="radio" id="ba" name="job" value="Business Analyst">
+        <label for="ba">Business Analyst</label><br>
+
+        <input type="radio" id="pm" name="job" value="Project Manager">
+        <label for="pm">Project Manager</label><br>
+
+        <input type="radio" id="sc" name="job" value="Scrum Master">
+        <label for="sc">Scrum Master</label><br>
+        <hr>
+
+        <button type="reset">Empty</button>
+        <button type="submit">Send</button>
+
+    </form>
+
+</body>
+</html>
